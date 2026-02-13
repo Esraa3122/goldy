@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:goldy/core/constants/app_colors.dart';
 import 'package:goldy/core/constants/app_strings.dart';
+import 'package:goldy/core/routing/routes.dart';
 import 'package:goldy/core/widgets/custom_button.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -13,14 +14,18 @@ class HomeScreen extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
           CustomButton(
-            onPressed: () {},
+            onPressed: () {
+              Navigator.pushNamed(context, AppRoutes.goldScreen);
+            },
             text: AppStrings.gold,
             color: AppColors.goldColor,
           ),
           SizedBox(height: 15),
           CustomButton(
-            onPressed: () {},
-            text: AppStrings.silver,
+            onPressed: () {
+              Navigator.pushNamed(context, AppRoutes.sliverScreen);
+            },
+            text: AppStrings.sliver,
             color: AppColors.sliverColor,
           ),
         ],
